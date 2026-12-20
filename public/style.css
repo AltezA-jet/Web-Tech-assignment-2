@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+form,
+.card {
+  width: 100%;
+  max-width: 320px;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+input,
+button {
+  padding: 10px;
+  font-size: 16px;
+}
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.underweight {
+  color: #2563eb;
+}
+.normal {
+  color: green;
+}
+.overweight {
+  color: #b8860b;
+}
+.obese {
+  color: red;
+}
+
+#result {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.error {
+  color: red;
+}

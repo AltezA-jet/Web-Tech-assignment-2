@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <form id="bmi-form" novalidate>
+      <label for="weight">Weight (kg)</label>
+      <input type="number" id="weight" name="weight" step="any" />
+
+      <label for="height">Height (m)</label>
+      <input type="number" id="height" name="height" step="any" />
+
+      <button type="submit">Calculate</button>
+
+      <div id="result"></div>
+    </form>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
